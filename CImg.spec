@@ -4,7 +4,7 @@
 
 Summary:	Tools for advanced image processing
 Name:		cimg
-Version:		4.0.3
+Version:		4.1.0
 Release:		1
 License:		CeCILL
 Group:	Graphics/Utilities
